@@ -3,4 +3,3 @@
 .vscode
 *.md
 !README.md
-images/*.svg
