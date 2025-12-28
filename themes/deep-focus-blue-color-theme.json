@@ -215,7 +215,7 @@
       "name": "Inserted",
       "scope": "markup.inserted.diff",
       "settings": {
-        "foreground": "#c5e478ff"
+        "foreground": "#d4d982ff"
       }
     },
     {
@@ -257,7 +257,7 @@
       "name": "Support Constant Math",
       "scope": "support.constant.math",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -320,7 +320,7 @@
       "name": "Variable",
       "scope": "variable",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -377,7 +377,7 @@
       "name": "Inherited class",
       "scope": "entity.other.inherited-class",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -422,14 +422,14 @@
       "scope": "entity.other.attribute-name",
       "settings": {
         "fontStyle": "",
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
       "name": "Entity Name Tag Custom",
       "scope": "entity.name.tag.custom",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -456,14 +456,14 @@
         "support.class"
       ],
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
       "name": "Support Variable DOM",
       "scope": "support.variable.dom",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -801,7 +801,7 @@
       "name": "Support Function",
       "scope": "support.function",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -921,7 +921,7 @@
       "name": "Bold",
       "scope": "bold",
       "settings": {
-        "foreground": "#c5e478",
+        "foreground": "#d4d982",
         "fontStyle": "bold"
       }
     },
@@ -1015,7 +1015,7 @@
       "name": "C# Enum",
       "scope": "entity.name.type.enum.cs",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1091,7 +1091,7 @@
       "name": "Elixir Functions",
       "scope": "source.elixir entity.name.function",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1108,7 +1108,7 @@
       "name": "Elixir String Punctuations",
       "scope": "source.elixir punctuation.definition.string",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1118,7 +1118,7 @@
         "source.elixir variable.other.readwrite.module.elixir punctuation.definition.variable.elixir"
       ],
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1240,7 +1240,7 @@
       "name": "ID Attribute Name in HTML",
       "scope": "entity.other.attribute-name.id.html",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1376,7 +1376,7 @@
       "name": "JSON Support Constants",
       "scope": "support.constant.json",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1476,7 +1476,7 @@
       "name": "Markdown Bold",
       "scope": "markup.bold",
       "settings": {
-        "foreground": "#c5e478",
+        "foreground": "#d4d982",
         "fontStyle": "bold"
       }
     },
@@ -1549,7 +1549,7 @@
       "name": "Markdown Inline Raw String",
       "scope": "markup.inline.raw.string.markdown",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1577,14 +1577,14 @@
       "name": "PHP Global Variables",
       "scope": "variable.other.global.php",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
       "name": "Declaration Punctuation in PHP Global Variables",
       "scope": "variable.other.global.php punctuation.definition.variable",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1625,7 +1625,7 @@
       "name": "Decorator Functions in Python",
       "scope": "entity.name.function.decorator.python",
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
@@ -1651,7 +1651,7 @@
         "variable.parameter.url.sass"
       ],
       "settings": {
-        "foreground": "#c5e478"
+        "foreground": "#d4d982"
       }
     },
     {
