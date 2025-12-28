@@ -32,24 +32,28 @@ This theme is based on a color combination discovered to enhance focus during ex
 
 ## Features
 
-- **Monochromatic Blue Syntax Highlighting**: All syntax colors stay within the blue spectrum
-- **Unified UI**: Sidebar, tabs, and status bar blend seamlessly
-- **Semantic Highlighting**: Enhanced support for TypeScript, JavaScript, and other languages
-- **Carefully Tuned Contrasts**: Each element is distinguishable while maintaining harmony
+- **Deep Blue UI**: Custom background (`#0d223a`) and text (`#b0c4de`) colors optimized for focus
+- **Night Owl Syntax Highlighting**: Beautiful and well-tested syntax colors from the popular Night Owl theme
+- **Unified UI**: Sidebar, tabs, and status bar blend seamlessly with the deep blue background
+- **Wide Language Support**: Comprehensive syntax highlighting for many programming languages
 
 ## Color Palette
 
-| Element | Color | Usage |
-|---------|-------|-------|
-| Background | `#0d223a` | Editor, terminal |
-| Text | `#b0c4de` | Default text, variables |
-| Comments | `#4a6a8c` | Subdued, non-intrusive |
-| Strings | `#87ceeb` | Sky blue for visibility |
-| Keywords | `#7eb8da` | Control flow, storage |
-| Functions | `#9ac0cd` | Function names, methods |
-| Types | `#8fb8d0` | Classes, interfaces |
-| Numbers | `#7ec8e3` | Numeric literals |
-| Constants | `#a4d3ee` | Constant values |
+### UI Colors (Custom - Focus Optimized)
+| Element | Color | Description |
+|---------|-------|-------------|
+| Background | `#0d223a` | Deep navy for reduced eye strain |
+| Text | `#b0c4de` | Light steel blue for comfortable reading |
+
+### Syntax Colors (from Night Owl)
+| Element | Color | Description |
+|---------|-------|-------------|
+| Comments | `#637777` | Muted gray-green |
+| Strings | `#ecc48d` | Warm tan/gold |
+| Keywords | `#c792ea` | Soft magenta |
+| Functions | `#82AAFF` | Bright blue |
+| Numbers | `#F78C6C` | Orange |
+| Variables | `#addb67` | Light green |
 
 ## Installation
 
@@ -96,6 +100,12 @@ For the best experience, consider these VS Code settings:
 }
 ```
 
+## Acknowledgments
+
+This theme uses syntax highlighting colors from the excellent [Night Owl](https://github.com/sdras/night-owl-vscode-theme) theme by [Sarah Drasner](https://github.com/sdras). Thank you for creating such a beautiful and well-designed color scheme!
+
 ## License
 
 MIT License
+
+See [LICENSE](./LICENSE) for details.

@@ -1,6 +1,10 @@
 MIT License
 
 Copyright (c) 2025 breaking-brake
+Copyright (c) 2018 Sarah Drasner (Night Owl theme - tokenColors)
+
+This theme includes syntax highlighting colors from the Night Owl VS Code theme
+by Sarah Drasner (https://github.com/sdras/night-owl-vscode-theme).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
