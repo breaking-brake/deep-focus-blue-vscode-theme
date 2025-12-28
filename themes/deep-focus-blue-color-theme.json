@@ -87,9 +87,9 @@
     "input.placeholderForeground": "#5a7a9a",
     "inputOption.activeBackground": "#2a5a8a",
     "inputOption.activeBorder": "#4a8aba",
-    "button.background": "#2a5a8a",
-    "button.foreground": "#e0e8f0",
-    "button.hoverBackground": "#3a6a9a",
+    "button.background": "#7e57c2cc",
+    "button.foreground": "#ffffffcc",
+    "button.hoverBackground": "#7e57c2",
     "button.secondaryBackground": "#1a3a5c",
     "button.secondaryForeground": "#b0c4de",
     "button.secondaryHoverBackground": "#2a4a6e",
@@ -177,7 +177,10 @@
     "textPreformat.foreground": "#9ac0cd",
     "textBlockQuote.background": "#0a1a2e",
     "textBlockQuote.border": "#3a7aaa",
-    "textCodeBlock.background": "#081524"
+    "textCodeBlock.background": "#081524",
+    "extensionButton.prominentForeground": "#ffffffcc",
+    "extensionButton.prominentBackground": "#7e57c2cc",
+    "extensionButton.prominentHoverBackground": "#7e57c2"
   },
   "tokenColors": [
     {
