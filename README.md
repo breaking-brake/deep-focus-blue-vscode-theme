@@ -9,7 +9,7 @@ A carefully designed dark blue theme optimized for deep concentration and reduce
 This theme is based on a color combination discovered to enhance focus during extended reading sessions:
 
 - **Text**: `#b0c4de` (Light Steel Blue)
-- **Background**: `#0d223a` (Deep Navy)
+- **Background**: `#071c30` (Deep Navy)
 
 ### Why This Works
 
@@ -32,7 +32,7 @@ This theme is based on a color combination discovered to enhance focus during ex
 
 ## Features
 
-- **Deep Blue UI**: Custom background (`#0d223a`) and text (`#b0c4de`) colors optimized for focus
+- **Deep Blue UI**: Custom background (`#071c30`) and text (`#b0c4de`) colors optimized for focus
 - **Night Owl Syntax Highlighting**: Beautiful and well-tested syntax colors from the popular Night Owl theme
 - **Unified UI**: Sidebar, tabs, and status bar blend seamlessly with the deep blue background
 - **Wide Language Support**: Comprehensive syntax highlighting for many programming languages
@@ -42,7 +42,7 @@ This theme is based on a color combination discovered to enhance focus during ex
 ### UI Colors (Custom - Focus Optimized)
 | Element | Color | Description |
 |---------|-------|-------------|
-| Background | `#0d223a` | Deep navy for reduced eye strain |
+| Background | `#071c30` | Deep navy for reduced eye strain |
 | Text | `#b0c4de` | Light steel blue for comfortable reading |
 
 ### Syntax Colors (from Night Owl)
