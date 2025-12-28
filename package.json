@@ -1,40 +1,37 @@
 {
-  "name": "deep-focus-blue",
-  "displayName": "Deep Focus Blue",
-  "description": "A carefully designed dark blue theme optimized for deep concentration and reduced eye strain. Based on research into color combinations that enhance focus during extended reading and coding sessions.",
-  "version": "1.0.0",
-  "publisher": "breaking-brake",
-  "engines": {
-    "vscode": "^1.80.0"
-  },
-  "categories": [
-    "Themes"
-  ],
-  "keywords": [
-    "dark",
-    "blue",
-    "focus",
-    "eye-care",
-    "low-contrast",
-    "monochrome"
-  ],
-  "contributes": {
-    "themes": [
-      {
-        "label": "Deep Focus Blue",
-        "uiTheme": "vs-dark",
-        "path": "./themes/deep-focus-blue-color-theme.json"
-      }
-    ]
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/breaking-brake/deep-focus-blue"
-  },
-  "license": "MIT",
-  "icon": "images/icon.png",
-  "galleryBanner": {
-    "color": "#0d223a",
-    "theme": "dark"
-  }
+	"name": "deep-focus-blue",
+	"displayName": "Deep Focus Blue",
+	"description": "A carefully designed dark blue theme optimized for deep concentration and reduced eye strain. Based on research into color combinations that enhance focus during extended reading and coding sessions.",
+	"version": "0.1.0",
+	"publisher": "breaking-brake",
+	"engines": {
+		"vscode": "^1.80.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"keywords": [
+		"Theme",
+		"Dark Theme",
+		"Night Theme"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "Deep Focus Blue",
+				"uiTheme": "vs-dark",
+				"path": "./themes/deep-focus-blue-color-theme.json"
+			}
+		]
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/breaking-brake/deep-focus-blue-vscode-theme"
+	},
+	"license": "MIT",
+	"icon": "images/icon.png",
+	"galleryBanner": {
+		"color": "#0d223a",
+		"theme": "dark"
+	}
 }
